@@ -1,23 +1,22 @@
 # Hi there! 👋
 
-I am a **Backend Software Engineer** passionate about building scalable systems and automation.
+I am a **Senior Backend Software Engineer** passionate about scaling platforms, automating processes, and innovating with AI.
 
 ## About Me
 
-- 🎓 BS in Computer Engineering from UCLA
-- 💼 Backend Engineer at [TimelyCare](https://timelycare.com)
-- 🌱 Currently learning Go and exploring system design patterns
-- 🚀 Focused on writing maintainable, scalable code that delivers business value
+- 💼 Senior Backend Software Engineer at [TimelyCare](https://timelycare.com) serving millions of students in need
+- 🏗️ Skills: System Design & Architecture, DevOps & Infrastructure
+- 🎓 BS in Computer Engineering UCLA
+- 🌱 Currently learning Go and Event-Driven Architecture for Microservices
+- 🌱 Learning mobile development: EXPO, EAS, Convex, Next.js, Vercel
 
+<!--
+## Professional skills
 
-## Professional Interests
-
-- 🏗️ System Design & Architecture
 - 🔧 DevOps & Infrastructure
 - 📚 Technical Documentation
 - 🧪 Exploring New Technologies
-
-<!--
+- 🚀 Focused on writing maintainable, scalable code that delivers business value
 - 🤖 `Anna Li Bot` discord bot
   - 💻 `cookieandrock.dev` Learning Full Stack Development: Next.js,
     TailwindCSS, Strapi (CMS), Nginx (reverse proxy), MongoDB, and DevOps.
@@ -31,21 +30,19 @@ I am a **Backend Software Engineer** passionate about building scalable systems 
 - 🌱 I'm learning reverse ssh tunnel, gpio on rpi, and makefiles
 -->
 
-## Engineering Philosophy
+## Software Engineering Philosophy
 
-I believe in:
+- **Systematic Itteration**: Building software methodically focusing on velocity and maintainability
+- **Build and Validate Fast**: MVPs and fast itteration backed by data from real-world feedback and analytics
+- **Focus on Business Value**: Alining enigneering to prioritize working on what matters
 
-- **Systematic Development**: Building software methodically with a focus on long-term maintainability
-- **Fast and Iterative Progress**: Starting with MVPs and evolving based on real-world feedback
-- **Driving Business Value**: Knowing when to prioritize for speed or maintainability
-- **Automation First**: Automating repetitive tasks
-
+<!--
 ### Why This Matters
 
 My journey in software engineering has taught me the importance of sustainable development practices. For example, I used to spend hours manually setting up Raspberry Pi devices each year. So I wrote automation scripts, now I can set up a new headless Raspberry Pi in a few commands.
 
 This experience shaped my view on software development. It keeps me grounded in what actually matters. It's all about solving problems with software. Too often I find myself getting stuck in optimizing for long-term maintainability, or code cleanliness. I lose sight of the actual problem I'm trying to solve. Hahaha, things were much simpler when I didn't know how to code.
-
+-->
 ## Let's Connect!
 
-I'm always looking to collaborate on interesting projects. Let's connect!
+I'm looking to collaborate on interesting projects. Let's connect!
