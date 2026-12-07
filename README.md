@@ -1,4 +1,4 @@
-👋 I'm Michael, Head of Engineering at Native Advantage, a new Medicare Advantage plan. I own the architecture, the build-versus-buy calls and production operations for the plan's APIs, data pipelines and vendor integrations. Before this I was a backend engineer at TimelyCare and worked on instrument software at Illumina.
+👋 I'm Michael, Head of Engineering at Native Advantage, a new Medicare Advantage plan. I own the architecture, the build-versus-buy calls and production operations for the plan's APIs, data pipelines and vendor integrations. Before this I worked as a Senior Software Engineer at TimelyCare and worked on instrument software at Illumina.
 
 ## About Me
 
