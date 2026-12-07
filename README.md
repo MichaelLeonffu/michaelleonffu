@@ -2,10 +2,10 @@
 
 ## About Me
 
-- 💼 Head of Engineering at [Native Advantage](https://nativeadvantage.com) the first and only tribally owned Medicare Advantage health plan in the United States
-- 💼 5 Years of experience in healthcare industry, previously worked as a Senior Software Engineer at [TimelyCare](https://timelycare.com) serving millions of students
+- 💼 [Native Advantage](https://nativeadvantage.com) the first and only tribally owned Medicare Advantage health plan in the United States
+- 💼 5 Years of experience in the healthcare industry, including [TimelyCare](https://timelycare.com), which serves millions of students
 - 🏗️ Skills: Leadership, System Design & Architecture, Infrastructure
-- 🌱 Experimenting with agentic workflows to produce incredible results
+- 🌱 Building with agentic workflows to produce incredible results
 
 ## Values and Philosophy
 
